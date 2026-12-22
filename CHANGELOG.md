@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.4] - 2026-12-22
+
+- Maintenance release, no functional change.
+
 ## [1.1.3] - 2026-11-16
 
 - Maintenance release, no functional change.
@@ -61,7 +65,8 @@ the notes of the version's GitHub Release.
 - CI (format, lint, tests on Node 22 and 24, store checks, Docker build),
   UI-driven Release workflow, GitHub Releases and Dependabot.
 
-[Unreleased]: https://github.com/prohand/gladys-cync/compare/v1.1.3...HEAD
+[Unreleased]: https://github.com/prohand/gladys-cync/compare/v1.1.4...HEAD
+[1.1.4]: https://github.com/prohand/gladys-cync/compare/v1.1.3...v1.1.4
 [1.1.3]: https://github.com/prohand/gladys-cync/compare/v1.1.2...v1.1.3
 [1.1.2]: https://github.com/prohand/gladys-cync/compare/v1.1.1...v1.1.2
 [1.1.1]: https://github.com/prohand/gladys-cync/compare/v1.1.0...v1.1.1
